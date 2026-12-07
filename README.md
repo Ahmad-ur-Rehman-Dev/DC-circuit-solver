@@ -2,6 +2,12 @@
 
 Plain HTML, CSS and JavaScript. Draw a DC circuit on a grid and solve it with modified nodal analysis. No dependencies, no build step.
 
+## Links
+
+- Live demo: https://ahmad-ur-rehman-dev.github.io/DC-circuit-solver/
+- Repository: https://github.com/Ahmad-ur-Rehman-Dev/DC-circuit-solver
+- Prompts used: [prompt.md](prompt.md)
+
 ## Run
 
 ```bash
@@ -58,3 +64,4 @@ Default circuit: 10 V, 1 kΩ + 2 kΩ in series → 3.333 mA, N2 = 6.667 V.
 ## License
 
 MIT
+

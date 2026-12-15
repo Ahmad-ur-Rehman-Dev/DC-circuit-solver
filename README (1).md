@@ -4,8 +4,9 @@ Plain HTML, CSS and JavaScript. Draw a DC circuit on a grid and solve it with mo
 
 ## Links
 
-- Live demo: https://ahmad-ur-rehman-dev.github.io/DC-circuit-solver/
+- Live demo (always the latest version): https://ahmad-ur-rehman-dev.github.io/DC-circuit-solver/
 - Repository: https://github.com/Ahmad-ur-Rehman-Dev/DC-circuit-solver
+- Source code: https://github.com/Ahmad-ur-Rehman-Dev/DC-circuit-solver/blob/main/index.html
 - Prompts used: [prompt.md](prompt.md)
 
 ## Run

@@ -78,6 +78,8 @@ Every prompt used, in order, to build this project with Claude. Typos are kept a
 
 > Also add link of this updated version in readme.md
 
+** [It did not worked] **
+
 ## 15. AC and DC, dependent sources, op amp
 
 > Make the updated version of AC and DC circuit simulator with dependent sources and op amp as well in the options and also create an index.html, prompts.md(for all prompts from start to end) and readme.md with latest link for the updated version and updated readme.md and other

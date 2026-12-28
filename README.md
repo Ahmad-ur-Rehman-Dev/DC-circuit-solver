@@ -4,10 +4,10 @@ Plain HTML, CSS and JavaScript. Draw a circuit on a grid and solve it with modif
 
 ## Links
 
-- Live demo (always the latest version): https://ahmad-ur-rehman-dev.github.io/DC-circuit-solver/
+- **Open the latest simulator:** https://ahmad-ur-rehman-dev.github.io/DC-circuit-solver/
+- **Prompts and feature status:** https://github.com/Ahmad-ur-Rehman-Dev/DC-circuit-solver/blob/main/prompts.md
 - Repository: https://github.com/Ahmad-ur-Rehman-Dev/DC-circuit-solver
 - Source code: https://github.com/Ahmad-ur-Rehman-Dev/DC-circuit-solver/blob/main/index.html
-- Prompts used: [prompts.md](prompts.md)
 
 ## Run
 

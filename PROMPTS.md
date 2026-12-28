@@ -79,7 +79,9 @@ Every prompt used to build this project, in order. Each feature inside a prompt 
 | `prompt.md` of prompts | ✅ | now this file, `prompts.md` |
 | How to add a contributor | ✅ | answered |
 | How to push and pull | ✅ | answered |
-*** It did not work as it was unable to explain me how to use Git Hub.
+
+## It did not work as it was unable to explain me how to use Git Hub.##
+
 ## 6. Website link
 
 > Code.html ka website link bna kr do jisa ma open kron to meri website open ho jaa
@@ -171,7 +173,8 @@ Every prompt used to build this project, in order. Each feature inside a prompt 
 |---|---|---|
 | Tapping a part drops it into the circuit | ✅ | |
 | Dragging a part out of the sidebar places it where released | 🟡 | |
-*** It did not work well as it has some flaws.
+
+## It did not work well as it has some flaws.##
 
 ## 13. Drag a part in, and power
 
@@ -191,7 +194,7 @@ Every prompt used to build this project, in order. Each feature inside a prompt 
 |---|---|---|
 | Link to the updated version in README.md | ✅ | GitHub Pages link, always the latest after you commit |
 
-***It did not wrked like it gave me link but i was unable to apply it on my repository and the old link was opening only by clicking link.
+### It did not wrked like it gave me link but i was unable to apply it on my repository and the old link was opening only by clicking link. ###
 
 
 ## 15. AC and DC, dependent sources, op amp

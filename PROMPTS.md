@@ -79,7 +79,7 @@ Every prompt used to build this project, in order. Each feature inside a prompt 
 | `prompt.md` of prompts | ✅ | now this file, `prompts.md` |
 | How to add a contributor | ✅ | answered |
 | How to push and pull | ✅ | answered |
-
+*** It did not work as it was unable to explain me how to use Git Hub.
 ## 6. Website link
 
 > Code.html ka website link bna kr do jisa ma open kron to meri website open ho jaa
@@ -171,6 +171,7 @@ Every prompt used to build this project, in order. Each feature inside a prompt 
 |---|---|---|
 | Tapping a part drops it into the circuit | ✅ | |
 | Dragging a part out of the sidebar places it where released | 🟡 | |
+*** It did not work well as it has some flaws.
 
 ## 13. Drag a part in, and power
 
@@ -189,6 +190,9 @@ Every prompt used to build this project, in order. Each feature inside a prompt 
 | Feature | Status | Note |
 |---|---|---|
 | Link to the updated version in README.md | ✅ | GitHub Pages link, always the latest after you commit |
+
+***It did not wrked like it gave me link but i was unable to apply it on my repository and the old link was opening only by clicking link.
+
 
 ## 15. AC and DC, dependent sources, op amp
 
@@ -209,25 +213,82 @@ Every prompt used to build this project, in order. Each feature inside a prompt 
 
 > In my latest simulator following are the deficiencies:
 > 1: on clicking add it shows component but after clicking one component it dissapears while it should remain standby to add more components at a time according to need and place them at a side (left upper corner) from where they can be used one by one and then a "x" symbol to return to circuit.
+
+# worked
+
 > 2: wires should be in main menu not in component section and should remain steady in circuit not moved with comppnents but separated when component is moved. In fact components could move not wires.
+
+# worked
+
 > 3: in components section use symbol of each component with name
+
+# worked
+
 > 4: whole page not only circuit could be zoomed in and out with fingers
+
+# worked
+
 > 5: give error when circuit is incorrect i.e:(not connected comppnent, no ground, short circuit, voltage sources in parallel, current sources in series, e.t.c.) show error in statement form and tells what happened and what to do.
+
+# worked
+
 > 6: add switches spst and spdt in component section
+
+# worked
+
 > 7: show the polarity of each component and direction of current of each component( actual and passive sign convention with different colours defined in main menu)
+
+# worked
+
 > 8: i can create joint between two existing or new and an existing wires by clicking common pont and options shows: connect or disconnect
+
+# worked
+
 > 9: Also reduce the size of side bar more verticle than horizontal (3 components in each row) two show circuit on side
+
+# worked
+
 > 10: add options in main menu for save, new circuit, on top of main menu i can open upto 10 circuits at a time and can work on these like tabs in chrome. And if i wanted to close my application it ask me to save or discard changes or delete each file one by one but i can also close like tabs in chrome.
+
+# worked
+
 > 11: after clicking save the circuit diagram alongwith calculations and performed task saves in gallary in an organized single page form with coloured diagram and plane text.
+
+# Not worked
+
 > 12: add animations like current flowing, dividing, meeting, voltage droping or rising, energy dissipated, delivered,
+
+# worked
+
 > 13: add sound effects like when click run, if error, if completed loop, when calculations completed,
+
+# worked
+
 > 14: have two themes dark and bright
+
+# worked
+
 > 15: can draw and solve multiple circuits in single file and there calculations are separated by separate columns.
+
+# worked
+
 > 16: can compare two or more circuits
+
+# worked
+
 > 17: can undergo source transmission.
 > 18: can give values at open circuit or short circuit.
+
+# worked
+
 > 19: can draw a circuit and solve it/run it then change it and run it. Both calculations shown in results in order
+
+# worked
+
 > 20:add an option in main menu name i as identifier(on clicking i side bar opens) to identify nodes, mesh, etc and have options like nodes, loops, sorces,  resistors, short corcuits, parallelrelations, series relations, super node, supermesh, theverin voltage, resistance by clicking desired option and it shows the desired result by highlighting the desired parts of the circuit.
+
+# worked
+
 > Make index.html, README.md
 
 | # | Feature | Status | Note |
@@ -369,3 +430,5 @@ Every prompt used to build this project, in order. Each feature inside a prompt 
 | Image export | no | 🟡 | circuit PNG; download works from GitHub Pages or a local copy |
 | Circuit library | no | ✅ | six examples; each loads and solves |
 | Graph on graph paper as an image | no | 🟡 | drawn and turned into a PNG; the look has not been seen on screen |
+
+### It Worked well as it has a 3D option in the form of breadboard to show circuit in 3D.
